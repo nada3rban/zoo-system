@@ -1,0 +1,1 @@
+enum AnimalType { mammal, bird, reptile, amphibian, fish }
